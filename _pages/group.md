@@ -10,10 +10,6 @@ page_order: 3
 
 ## Current Group
 
-#### Postdoctoral Researcher
-
-+ Jia Liu
-
 #### Ph.D. Students
 
 + Chengzhu Huang
@@ -24,10 +20,13 @@ page_order: 3
 
 ## Alumni
 
-#### Former Postdoctoral Researcher
+#### Former Postdoctoral Researchers
 
++ Jia Liu, 2025-2026.<br>
+  **First job**:  Lecturer (equivalent to US tenure-track Assistant Professor), School of Statistics and Data Science, Jiangxi University of Finance and Economics.
 + [Zhongyuan Lyu](https://zhongyuanlyu.github.io) (co-mentored with Kaizheng Wang), 2023-2025.<br>
-  **First job**: Lecturer (Assistant Professor) at the University of Sydney Business School.
+  **First job**:  Lecturer (equivalent to US tenure-track Assistant Professor), Discipline of Business Analytics at the University of Sydney Business School.
+
 
 #### Graduated Ph.D. Students
 
